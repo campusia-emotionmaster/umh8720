@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8720: interactive labs for critical analysis of clinical trials (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25575668"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25575668"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25575669"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8720/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8720"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Beaudart"
+    given-names: "Charlotte"
+    affiliation: "Université de Namur"
+    orcid: "https://orcid.org/0000-0002-0827-5303"
+keywords:
+  - clinical trials
+  - critical appraisal
+  - sample size
+  - statistical power
+  - multiple testing
+  - publication bias
+  - risk communication
+  - number needed to treat
+  - skin care
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus

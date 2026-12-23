@@ -1,0 +1,60 @@
+{
+  "slug": "umh8720",
+  "name": "umh8720",
+  "tagline": "Análisis crítico de ensayos clínicos (UMH 8720)",
+  "description": "Laboratorios interactivos de apoyo a la asignatura de análisis crítico de ensayos clínicos: potencia y tamaño de la muestra, abandonos y poblaciones de análisis, contrastes múltiples, beneficio y riesgo declarados con honestidad, sesgo de publicación y riesgos poco frecuentes, con datos simulados, código en R, retos calculados por código, ruta adaptativa y tutor de IA estructurado. Máster Erasmus Mundus EMOTION.",
+  "eyebrow": "UMH 8720 · Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+  "h1": "Leer un ensayo clínico *con ojo crítico y con números*",
+  "lede": "Seis laboratorios para predecir, experimentar y explicar con números por qué fracasan o engañan algunos ensayos clínicos: cuántos participantes hacen falta, qué pasa cuando abandonan, cómo crecen los falsos positivos, cuánto beneficio y cuánto daño hay de verdad, qué falta en lo publicado y qué significa no ver ningún caso. Cada reto lo corrige el código y los datos son simulados. Funciona sin clave; con tu clave, un tutor de IA te guía paso a paso sin darte la respuesta. No redacta ni corrige tu informe y no sustituye las lecturas, las tutorías ni al profesorado.",
+  "logo_icon": "chart",
+  "ia": true,
+  "lang": "en",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh8720 · Critical analysis of clinical trials",
+      "eyebrow": "UMH 8720 · EMOTION Erasmus Mundus Master in Skin Health and Care",
+      "h1": "Read a clinical trial *with a critical eye and with numbers*",
+      "lede": "Six labs to predict, experiment and explain with numbers why some clinical trials fail or mislead: how many participants are needed, what happens when they drop out, how false positives grow, how much benefit and how much harm there really is, what is missing from what is published and what it means to see no case. Every challenge is marked by code and the data are simulated. It works without a key; with your key, an AI tutor guides you step by step without giving you the answer. It does not write or mark your report and does not replace the readings, the tutorials or the teaching staff."
+    },
+    "pt": {
+      "title": "umh8720 · Análise crítica de ensaios clínicos",
+      "eyebrow": "UMH 8720 · Mestrado Erasmus Mundus EMOTION em Saúde e Cuidado da Pele",
+      "h1": "Ler um ensaio clínico *com olhar crítico e com números*",
+      "lede": "Seis laboratórios para prever, experimentar e explicar com números por que falham ou enganam alguns ensaios clínicos: quantos participantes são necessários, o que acontece quando abandonam, como crescem os falsos positivos, quanto benefício e quanto dano há de facto, o que falta no publicado e o que significa não ver nenhum caso. Cada desafio é corrigido pelo código e os dados são simulados. Funciona sem chave; com a sua chave, um tutor de IA guia-o passo a passo sem lhe dar a resposta. Não redige nem corrige o seu relatório e não substitui as leituras, as tutorias nem o corpo docente."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Charlotte Beaudart",
+      "orcid": "0000-0002-0827-5303",
+      "affiliation": "Université de Namur"
+    }
+  ],
+  "icon": null
+}
